@@ -1,0 +1,8 @@
+package zad03;
+
+public class Main3 {
+    public static void main(String[] args) {
+        Car car = new Car("Toyota", "Corolla", 5);
+        car.showInformation();
+    }
+}
